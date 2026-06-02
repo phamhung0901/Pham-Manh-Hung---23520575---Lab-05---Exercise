@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Service &amp; Async Task Test"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btn_start_bg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Background Service" />
+
+        <Button
+            android:id="@+id/btn_stop_bg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stop Background Service" />
+
+        <Space android:layout_width="match_parent" android:layout_height="8dp" />
+
+        <Button
+            android:id="@+id/btn_start_fg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Foreground Service" />
+
+        <Button
+            android:id="@+id/btn_stop_fg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stop Foreground Service" />
+
+        <Space android:layout_width="match_parent" android:layout_height="8dp" />
+
+        <Button
+            android:id="@+id/btn_bind"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bind Service" />
+
+        <Button
+            android:id="@+id/btn_unbind"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Unbind Service" />
+
+        <Button
+            android:id="@+id/btn_get_count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Get Bound Count" />
+
+        <Space android:layout_width="match_parent" android:layout_height="8dp" />
+
+        <Button
+            android:id="@+id/btn_async_task"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Run AsyncTask" />
+
+        <Button
+            android:id="@+id/btn_executor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Run ExecutorService" />
+
+        <Space android:layout_width="match_parent" android:layout_height="16dp" />
+
+        <TextView
+            android:id="@+id/tv_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Result will appear here"
+            android:padding="8dp"
+            android:background="#EEEEEE" />
+
+    </LinearLayout>
+</ScrollView>
